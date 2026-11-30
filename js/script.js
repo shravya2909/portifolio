@@ -283,7 +283,7 @@
     "heart": {
       tag: "Machine learning",
       title: "Heart Disease Prediction using Machine Learning",
-      metric: "Up to 90% accuracy (SVM)",
+      metric: "About 84% accuracy, 0.91 ROC AUC (cross-validated)",
       summary: "Predicts heart disease risk from the UCI Cleveland dataset, benchmarking four models.",
       impact: "Shows why comparing several models matters before trusting one.",
       stack: ["Python", "SVM", "Random Forest", "XGBoost", "Logistic Regression"],
