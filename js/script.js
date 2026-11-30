@@ -249,7 +249,8 @@
       title: "Deep Learning-Based Prediction of CRISPR gRNA Efficiency and Off-Target Risk",
       summary: "A CNN that predicts how well a CRISPR guide RNA works and how likely it is to cut off-target.",
       impact: "Helps researchers narrow down guide candidates before running costly lab experiments.",
-      stack: ["CNN", "Deep learning", "Bioinformatics"]
+      stack: ["CNN", "Deep learning", "Bioinformatics"],
+      repo: GH + "CRISPR-predictor"
     },
     "jarvis": {
       tag: "Jan – Mar 2025 · AI assistant",
@@ -261,9 +262,9 @@
     "scoliosis": {
       tag: "Mar – Jun 2025 · Medical imaging",
       title: "Scoliosis Detection using Machine Learning",
-      summary: "A CNN that detects scoliosis from spine X-ray images with high accuracy.",
-      impact: "Supports earlier diagnosis and fewer manual interpretation errors.",
-      stack: ["CNN", "Computer vision"]
+      summary: "Measures spinal curvature (the Cobb angle) from a spine image and grades severity as normal, mild, moderate or severe.",
+      impact: "Tested on synthetic spines only (about 1.4 degrees mean error on 300 held-out cases); a learning project, not a medical device.",
+      stack: ["Python", "NumPy", "SciPy", "Computer vision"]
     },
     "medico": {
       tag: "Aug 2025 – Present · In progress",
@@ -291,8 +292,10 @@
     "tictactoe": {
       tag: "Jun 2024 · Game",
       title: "Interactive Tic-Tac-Toe Game (Java + Swing)",
-      summary: "A two-player desktop game with win and tie detection and a pastel-themed interface.",
-      stack: ["Java", "Swing"],
+      image: "img/projects/tictactoe.jpg",
+      imageAlt: "Tic-Tac-Toe window showing X wins on a pink and green board",
+      summary: "A desktop game with two-player mode and a computer opponent at three levels, the hardest of which cannot be beaten (negamax with alpha-beta pruning). Unit-tested, with CI.",
+      stack: ["Java", "Swing", "Minimax"],
       repo: GH + "TicTacToe-Game-Java"
     },
     "2048fruit": {
@@ -306,15 +309,21 @@
     },
     "mirrorbeam": {
       tag: "Game",
-      title: "Mirror Beam",
-      summary: "A puzzle game about redirecting a beam of light through mirrors to reach a target.",
-      stack: ["Game"]
+      title: "Lumen98",
+      image: "img/projects/lumen98.jpg",
+      imageAlt: "Lumen98 world select screen with a Y2K desktop look",
+      summary: "A Y2K-style laser puzzle game: rotate mirrors, route beams through splitters, colour filters and portals, and light every crystal. 24 levels, with a built-in solver that verifies each level and powers hints.",
+      stack: ["React", "TypeScript", "Vite", "Tailwind"],
+      repo: GH + "lumen98"
     },
     "pixeldream": {
       tag: "Game",
-      title: "Pixel Dream",
-      summary: "A small pixel-art game exploring level design and lightweight mechanics.",
-      stack: ["Game"]
+      title: "pixel.dream",
+      image: "img/projects/pixel-dream.jpg",
+      imageAlt: "pixel.dream nonogram puzzle in progress with a Windows 98 style window",
+      summary: "A Y2K-themed Nonogram (Picross) game with 12 puzzles from 5x5 to 15x15, hidden pixel art, undo/redo, keyboard and touch play.",
+      stack: ["React", "TypeScript", "Zustand", "Framer Motion"],
+      repo: GH + "pixel-dream"
     }
   };
 
