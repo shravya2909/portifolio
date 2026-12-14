@@ -1,0 +1,114 @@
+@import "tailwindcss";
+
+@theme {
+  --color-charcoal: #1c1815;
+  --color-charcoal-deep: #140f0d;
+  --color-maroon: #4a1016;
+  --color-maroon-deep: #330b10;
+  --color-maroon-bright: #6e1b23;
+  --color-cream: #f2eadb;
+  --color-cream-dim: #e4d9c4;
+  --color-ink: #0f0c0a;
+  --color-ink-soft: #3a322c;
+
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-inter), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-script: var(--font-parisienne), cursive;
+
+  --ease-site: cubic-bezier(0.16, 0.84, 0.2, 1);
+}
+
+:root {
+  --line: rgba(242, 234, 219, 0.14);
+  --line-strong: rgba(242, 234, 219, 0.22);
+  --line-on-cream: rgba(15, 12, 10, 0.14);
+  --gutter: clamp(1.25rem, 4vw, 3.5rem);
+  --measure: 68ch;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+}
+
+html.lenis {
+  height: auto;
+}
+
+/* Keeps an in-page anchor target clear of the sticky nav, for both the
+   Lenis-driven scroll and the native browser fallback (prefers-reduced-motion). */
+[id] {
+  scroll-margin-top: 88px;
+}
+
+body {
+  margin: 0;
+  background: var(--color-charcoal);
+  color: var(--color-cream);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  position: relative;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  line-height: 1.05;
+  margin: 0;
+}
+
+p {
+  margin: 0 0 1em;
+}
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 999;
+  pointer-events: none;
+  opacity: 0.045;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.measure {
+  max-width: var(--measure);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
